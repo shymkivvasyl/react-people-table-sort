@@ -2,6 +2,9 @@
 
 A web app for browsing and filtering historical people data.
 
+## Preview
+![Preview](src/preview.png)
+
 ## Features
 - Filter by sex (All / Male / Female)
 - Filter by century
